@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amo a Gigi</title>
+    <style>
+        /* Configurações Gerais Elegantes */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #ffe3e3 0%, #fbc2eb 100%);
+            color: #4a2828;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            text-align: center;
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            color: #b83b5e;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        header p {
+            font-style: italic;
+            font-size: 1.2rem;
+            color: #6a3939;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 800px;
+            width: 90%;
+            background: rgba(255, 255, 255, 0.85);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        /* Seção de Mensagens */
+        .mensagens-carrossel {
+            margin-bottom: 40px;
+            font-size: 1.4rem;
+            line-height: 1.8;
+            color: #53354a;
+        }
+
+        .mensagens-carrossel p {
+            margin: 15px 0;
+            font-weight: 300;
+        }
+
+        /* Botões */
+        .btn {
+            background-color: #b83b5e;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1rem;
+            font-family: 'Georgia', serif;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(184, 59, 94, 0.3);
+            text-line: none;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+        }
+
+        .btn:hover {
+            background-color: #922b47;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(184, 59, 94, 0.5);
+        }
+
+        /* Área do Segredo */
+        .segredo-container {
+            margin-top: 30px;
+            display: none;
+            animation: fadeIn 1s ease-in-out forwards;
+        }
+
+        .segredo-container svg {
+            width: 250px;
+            height: 250px;
+            margin-top: 20px;
+        }
+
+        .segredo-texto {
+            font-size: 1.3rem;
+            color: #b83b5e;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        /* Seção de Contato/Opções */
+        .opcoes-contato {
+            margin-top: 50px;
+            border-top: 1px solid rgba(184, 59, 94, 0.2);
+            padding-top: 30px;
+        }
+
+        .opcoes-contato h3 {
+            font-size: 1.6rem;
+            color: #53354a;
+            margin-bottom: 20px;
+        }
+
+        .btn-opcao {
+            background-color: #e84545;
+        }
+        
+        .btn-opcao:hover {
+            background-color: #903749;
+        }
+
+        /* Animação simples de fade in */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Amo a Gigi</h1>
+        <p>O meu lugar favorito no mundo é ao seu lado.</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="mensagens-carrossel">
+            <p>"Gigi, você é o motivo do meu sorriso mais sincero todos os dias."</p>
+            <p>"Seu amor transforma os meus dias comuns em momentos inesquecíveis."</p>
+            <p>"Amar você é a escolha mais fácil e bonita que eu já fiz na vida."</p>
+        </section>
+
+        <button class="btn" onclick="revelarSegredo()">Aperte e veja um segredo</button>
+
+        <div id="segredo" class="segredo-container">
+            <div class="segredo-texto">O segredo é que o meu mundo só faz sentido com você! ❤️</div>
+            <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 100,60 C 100,60 70,20 40,50 C 10,80 100,170 100,170 C 100,170 190,80 160,50 C 130,20 100,60 100,60 Z" fill="#ff7597" opacity="0.3"/>
+                <circle cx="85" cy="90" r="12" fill="#53354a" />
+                <path d="M 85,102 L 85,140 M 85,115 L 70,125 M 85,115 L 95,120" stroke="#53354a" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="115" cy="90" r="12" fill="#53354a" />
+                <path d="M 115,102 L 105,140 L 125,140 Z" fill="#b83b5e"/>
+                <path d="M 115,115 L 105,120 M 115,115 L 130,125" stroke="#53354a" stroke-width="4" stroke-linecap="round"/>
+                <path d="M 95,120 Q 100,122 105,120" stroke="#53354a" stroke-width="3" fill="none"/>
+                <path d="M 100,65 C 100,65 93,55 87,60 C 80,65 100,85 100,85 C 100,85 120,65 113,60 C 107,55 100,65 100,65 Z" fill="#e84545"/>
+            </svg>
+        </div>
+
+        <section class="opcoes-contato">
+            <h3>Precisa falar comigo?</h3>
+            
+            <a href="https://wa.me/5567991792626?text=Oi%20Gigi,%20preciso%20te%20falar%20uma%20coisa...%20Teve%20algo%20que%20me%20magoou%20e%20eu%20queria%20conversar." 
+               target="_blank" class="btn btn-opcao">
+               Opção 1: Reclamação
+            </a>
+
+            <a href="https://wa.me/5567991792626?text=Oi%20Gigi!%20Estou%20entrando%20em%20contato%20para%20te%20fazer%20um%20pedido%20muito%20especial..." 
+               target="_blank" class="btn btn-opcao">
+               Opção 2: Pedido
+            </a>
+        </section>
+
+    </div>
+
+    <script>
+        function revelarSegredo() {
+            const segredoDiv = document.getElementById('segredo');
+            if (segredoDiv.style.display === 'block') {
+                segredoDiv.style.display = 'none';
+            } else {
+                segredoDiv.style.display = 'block';
+                // Faz a tela rolar suavemente até o segredo aparecer
+                segredoDiv.scrollIntoView({ behavior: 'smooth' });
+            }
+        }
+    </script>
+
+</body>
+</html>
